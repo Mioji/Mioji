@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "username": "Mioji",
-  "collection_started_at": "2026-12-09T21:26:48Z",
-  "fetched_at": "2026-12-09T21:26:49Z",
+  "collection_started_at": "2026-12-10T23:12:23Z",
+  "fetched_at": "2026-12-10T23:12:24Z",
   "followers": 0,
   "following": 0,
   "gists": 0,
@@ -16,7 +16,7 @@
       "fork": false,
       "archived": false,
       "language": "Python",
-      "pushed_at": "2026-12-08T18:52:05Z"
+      "pushed_at": "2026-12-09T21:26:50Z"
     }
   ],
   "project_repositories": [],
@@ -32,12 +32,6 @@
       "type": "PushEvent",
       "repository": "Mioji/Mioji",
       "created_at": "2026-11-11T00:53:36Z"
-    },
-    {
-      "id": "19677504283",
-      "type": "WatchEvent",
-      "repository": "cloudflare/security-audit-skill",
-      "created_at": "2026-11-10T15:08:24Z"
     }
   ]
 }
