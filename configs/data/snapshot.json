@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "username": "Mioji",
-  "collection_started_at": "2026-12-22T14:25:31Z",
-  "fetched_at": "2026-12-22T14:25:32Z",
+  "collection_started_at": "2026-12-23T14:06:35Z",
+  "fetched_at": "2026-12-23T14:06:35Z",
   "followers": 0,
   "following": 0,
   "gists": 0,
@@ -16,9 +16,28 @@
       "fork": false,
       "archived": false,
       "language": "Python",
-      "pushed_at": "2026-12-21T15:51:56Z"
+      "pushed_at": "2026-12-22T14:25:34Z"
     }
   ],
   "project_repositories": [],
-  "events": []
+  "events": [
+    {
+      "id": "24490681220",
+      "type": "WatchEvent",
+      "repository": "PostHog/posthog",
+      "created_at": "2026-12-22T23:33:14Z"
+    },
+    {
+      "id": "24489795212",
+      "type": "WatchEvent",
+      "repository": "cloudspannerecosystem/spannercg",
+      "created_at": "2026-12-22T23:25:22Z"
+    },
+    {
+      "id": "24489773395",
+      "type": "WatchEvent",
+      "repository": "lollipopkit/ServerBox",
+      "created_at": "2026-12-22T23:25:11Z"
+    }
+  ]
 }
